@@ -1,0 +1,123 @@
+.mainContainer {
+  display: flex;
+  margin: 0 auto;
+  max-width: 1400px;
+  margin-top: 4em;
+  width: 95%;
+}
+
+.titles {
+  background-color: var(--card);
+  background-image: url("/image/ingredientes.webp");
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top-left-radius: 2em;
+  border-bottom-left-radius: 2em;
+  padding-left: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  justify-content: center;
+}
+
+.title {
+  font-size: 62px;
+  width: 85%;
+  line-height: 1em;
+}
+
+.introduction {
+  width: 80%;
+  line-height: 1.6em;
+}
+
+.mainImage {
+  width: 50%;
+  border-top-right-radius: 2em;
+  border-bottom-right-radius: 2em;
+}
+
+.secondaryImage {
+  display: none;
+}
+
+.searchRow {
+  display: flex;
+  gap: 0.75em;
+  margin-top: 1.2em;
+  max-width: 32em;
+}
+
+.searchInput {
+  flex: 1;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 1em;
+  padding: 0.85em 1em;
+  outline: none;
+}
+
+.searchBtn {
+  border: 0;
+  border-radius: 1em;
+  padding: 0.85em 1.1em;
+  cursor: pointer;
+  font-weight: 800;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.transit {
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+  min-height: 200px;
+}
+
+@media (max-width: 968px) {
+  .mainContainer {
+    flex-direction: column;
+    margin-top: 2em;
+    width: 90%;
+  }
+
+  .titles {
+    width: 100%;
+    padding: 3em 2em;
+    border-radius: 2em 2em 0 0;
+    text-align: center;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 2.5rem;
+    width: 100%;
+  }
+
+  .introduction {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .mainImage {
+    display: none;
+  }
+
+  .secondaryImage {
+    display: block;
+    width: 100%;
+    border-radius: 0 0 2em 2em;
+    object-fit: cover;
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 640px) {
+  .searchRow {
+    flex-direction: column;
+  }
+}

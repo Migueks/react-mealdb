@@ -1,0 +1,58 @@
+:root {
+  --bg: #fdfcfb;
+  --card: #e7fafe;
+  --text: #000000;
+  --text-secondary: #333333;
+
+  --surface: #ffffff;
+  --muted: #4b5563;
+  --border: #9c9c9c;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  --primary: #ff7426;
+  --primary-2: #1f6feb;
+
+  --radius: 16px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.container {
+  max-width: 1400px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 0 16px;
+}

@@ -1,0 +1,270 @@
+.wrap {
+  padding: 1.5em 0 4em;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.875em;
+  margin-bottom: 1.125em;
+}
+
+.topbarRight {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.homeLink {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 0.1875em;
+}
+
+.backBtn {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 0.625em 0.875em;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+.backBtn:active {
+  transform: translateY(0.0625em);
+}
+
+.favBtn {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.favIcon {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.state {
+  color: var(--muted);
+  padding: 1.125em 0;
+}
+
+.stateBox {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 1em;
+  padding: 1.125em;
+  box-shadow: var(--shadow);
+}
+
+.stateError {
+  color: red;
+  margin-bottom: 0.75em;
+}
+
+.retryBtn {
+  display: inline-block;
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 0.625em 0.875em;
+  cursor: pointer;
+}
+
+.header {
+  margin-bottom: 1.375em;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.125em;
+  align-items: start;
+}
+
+.imageWrap {
+  border: 0.0625em solid var(--border);
+  border-radius: 1.125em;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.03);
+  box-shadow: var(--shadow);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.metaCard {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 1.125em;
+  padding: 1em;
+  box-shadow: var(--shadow);
+}
+
+.title {
+  font-size: 28px;
+  line-height: 1.15;
+  margin-bottom: 0.625em;
+}
+
+.metaRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.375em;
+  margin-bottom: 0.75em;
+}
+
+.metaItem {
+  color: var(--text-secondary);
+}
+
+.metaLabel {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-bottom: 0.75em;
+}
+
+.tag {
+  border: 0.0625em solid var(--border);
+  background: rgba(255, 116, 38, 0.08);
+  padding: 0.375em 0.625em;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625em;
+}
+
+.linkBtn {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 0.625em 0.75em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  box-shadow: var(--shadow);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.125em;
+  align-items: start;
+}
+
+.card {
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 1.125em;
+  padding: 1em;
+  box-shadow: var(--shadow);
+}
+
+.h2 {
+  font-size: 18px;
+  margin-bottom: 0.75em;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.ingredients {
+  list-style: none;
+  display: grid;
+  gap: 0.625em;
+}
+
+.ingredient {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75em;
+  padding: 0.625em 0.75em;
+  border: 0.0625em solid var(--border);
+  border-radius: 0.875em;
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.ingredientName {
+  font-weight: 600;
+}
+
+.ingredientQty {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.instructions {
+  display: grid;
+  gap: 0.625em;
+}
+
+.p {
+  color: var(--text-secondary);
+}
+
+.videoCard {
+  margin-top: 1.125em;
+  border: 0.0625em solid var(--border);
+  background: var(--surface);
+  border-radius: 1.125em;
+  padding: 1em;
+  box-shadow: var(--shadow);
+}
+
+.videoWrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 1em;
+  overflow: hidden;
+  border: 0.0625em solid var(--border);
+}
+
+.iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 64em) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}

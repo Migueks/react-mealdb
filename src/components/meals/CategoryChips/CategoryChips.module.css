@@ -1,0 +1,116 @@
+.section {
+  padding: 1.25em 0;
+  margin-top: 3em;
+}
+
+.title {
+  font-size: 1.8em;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.03125em;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: clamp(0.75em, 1.6vw, 1.125em);
+  overflow: visible;
+  margin-bottom: 1em;
+}
+
+.chip,
+.chipActive {
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  min-width: 12.5em;
+  height: 12.5em;
+  border-radius: 1.5em;
+  background: linear-gradient(180deg, var(--surface) 0%, #f3f4f3 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 1.25em;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.chip:hover {
+  transform: translateY(-0.1875em);
+}
+
+.chipActive {
+  background: linear-gradient(180deg, var(--surface) 0%, #e2e4e2 100%);
+}
+
+.iconWrap {
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 1.25em;
+  pointer-events: none;
+}
+
+.icon {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  filter: drop-shadow(0 0.625em 0.625em rgba(0, 0, 0, 0.15));
+  transition: transform 0.2s ease;
+}
+
+.chip:hover .icon {
+  transform: scale(1.05);
+}
+
+.label {
+  font-size: 0.875em;
+  font-weight: 700;
+  color: #1a1a1a;
+  z-index: 2;
+  margin-top: auto;
+}
+
+@media (max-width: 1420px) {
+  .row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.875em;
+    scrollbar-width: auto;
+    -ms-overflow-style: auto;
+  }
+
+  .row::-webkit-scrollbar {
+    display: block;
+    height: 0.625em;
+  }
+
+  .row::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 62.4375em;
+  }
+
+  .row::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 62.4375em;
+  }
+
+  .chip,
+  .chipActive {
+    flex: 0 0 12.5em;
+    min-width: 12.5em;
+  }
+}

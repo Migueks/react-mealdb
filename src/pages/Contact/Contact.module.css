@@ -1,0 +1,201 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4em;
+  padding-top: 3em;
+  font-family: sans-serif;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.container {
+  max-width: 87.5em;
+  min-height: 36.5em;
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  gap: 4em;
+  align-items: stretch;
+}
+
+.chefCard {
+  flex: 1;
+  max-width: 350px;
+  background: linear-gradient(180deg, rgba(231, 249, 253, 0) 0%, #e7f9fd 100%);
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+}
+
+.chefCard img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.form {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  justify-content: center;
+}
+
+.formRow {
+  display: flex;
+  gap: 2em;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.5em;
+}
+
+.formGroup label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: #bbb;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: var(--text);
+}
+
+.formGroup textarea {
+  resize: vertical;
+}
+
+.submitBtn {
+  background-color: var(--text);
+  color: var(--surface);
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.submitBtn:hover {
+  background-color: var(--text-secondary);
+}
+
+.errorText {
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--primary);
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  margin-top: 0.6em;
+}
+
+.successText {
+  font-size: 16px;
+  line-height: 1.1;
+  opacity: 0.9;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .contact {
+    gap: 3em;
+    padding-top: 2em;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 3em;
+  }
+
+  .chefCard {
+    display: none;
+  }
+
+  .form {
+    flex: none;
+    width: 100%;
+    max-width: 68.75em;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact {
+    padding-top: 1.5em;
+    gap: 2em;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .chefCard {
+    display: none;
+  }
+
+  .formRow {
+    flex-direction: column;
+    gap: 1.5em;
+  }
+
+  .form {
+    gap: 1.5em;
+  }
+
+  .submitBtn {
+    width: 100%;
+    align-self: stretch;
+    text-align: center;
+  }
+
+  .actionsRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75em;
+  }
+
+  .successText {
+    margin-top: 1em;
+    white-space: normal;
+  }
+}
